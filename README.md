@@ -16,17 +16,22 @@ Atualmente, participo de projetos na Software House da UNIVAG, onde tenho a opor
 - Git e GitHub
 - Figma e Power BI
 
-## Alguns projetos
-###  Menu Digital
-Aplicação web desenvolvida para apresentar cardápios digitais de forma simples e organizada.
-🔗 [Ver projeto](https://github.com/Adriely1234/menu-palette-preview)
+## Projetos 
+### ConectaUnivag
+Projeto desenvolvido na Software House da UNIVAG, com o objetivo de integrar e facilitar o acesso aos serviços e recursos acadêmicos da instituição.
+Minha participação envolve prototipação no Figma, desenvolvimento front-end, documentação e melhorias nas funcionalidades do sistema, incluindo a interface de gerenciamento de mapas dos laboratórios.
+## Tecnologias: HTML, CSS, JavaScript e Figma.
+🔗 Repositório: [Software House UNIVAG ](https://github.com/Software-House-Univag/ConectaUnivag---novas-telas-) 
 
-### Dashboard TI Brasil 2025
-Projeto desenvolvido para visualizar e analisar informações sobre o mercado de trabalho na área de Tecnologia da Informação.
-🔗 [Ver projeto](https://github.com/Adriely1234/dashboard-ti-2025)
+### SIGA NAP – Sistema Integrado de Gestão e Acompanhamento
+Projeto desenvolvido como Trabalho de Conclusão de Curso (TCC) em Engenharia de Software.
+O sistema tem como objetivo auxiliar na gestão e no monitoramento dos atendimentos realizados pelo Núcleo de Apoio Psicopedagógico (NAP), contribuindo para a organização das informações e o acompanhamento dos atendimentos.
+## Tecnologias: React, TypeScript, Node.js, Tailwind CSS, PostgreSQL e Prisma ORM.
 
-### VivaTech
-Projeto desenvolvido em 2025, com foco em tecnologia e apresentação de soluções digitais.
+### Menu Digital
+Aplicação web desenvolvida para apresentar cardápios digitais de forma simples e organizada, facilitando a visualização dos produtos.
+Tecnologias: React, TypeScript, Tailwind CSS e Vite.
+🔗 Ver projeto no GitHub
 
 ## Sempre aprendendo
 Atualmente, estou aprimorando meus conhecimentos em JavaScript, TypeScript, React, Node.js, banco de dados e testes de software.
